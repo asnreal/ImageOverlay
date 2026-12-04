@@ -1,0 +1,61 @@
+{
+  "images": [
+    {
+      "path": "bundled/01.jpeg",
+      "name": "01"
+    },
+    {
+      "path": "bundled/02.png",
+      "name": "02"
+    },
+    {
+      "path": "bundled/03.png",
+      "name": "03"
+    },
+    {
+      "path": "bundled/04.png",
+      "name": "04"
+    },
+    {
+      "path": "bundled/05.png",
+      "name": "05"
+    },
+    {
+      "path": "bundled/06.png",
+      "name": "06"
+    },
+    {
+      "path": "bundled/07.png",
+      "name": "07"
+    },
+    {
+      "path": "bundled/08.png",
+      "name": "08"
+    },
+    {
+      "path": "bundled/09.png",
+      "name": "09"
+    },
+    {
+      "path": "bundled/10.png",
+      "name": "10"
+    },
+    {
+      "path": "bundled/11.png",
+      "name": "11"
+    },
+    {
+      "path": "bundled/12.png",
+      "name": "12"
+    },
+    {
+      "path": "bundled/then-i-walk-in-model-alexander-original-selfie.png",
+      "name": "then-i-walk-in-model-alexander-original-selfie"
+    }
+  ],
+  "opacity": 0.6,
+  "index": 0,
+  "size": 300,
+  "right": null,
+  "y": 20
+}
