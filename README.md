@@ -19,3 +19,7 @@ Clock app for the Roblox game Violence District.
 Run the game in windowed or borderless mode. It also works with [VD Shaders](https://github.com/asnreal/VD-Shaders).
 
 For callouts that switch to the map by themselves, in one app with the shaders and the 1v1 timer, get [VD Suite](https://github.com/asnreal/VD-Suite).
+
+## License
+
+ImageOverlay is free to use, but you may not republish or redistribute it. Share the link to this page instead. See [LICENSE](LICENSE) for the details.
