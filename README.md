@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> **IF YOU WANT THE FULL MAINTAINED EXPERIENCE OF VD SHADERS, GO TO [VD SUITE](https://github.com/asnreal/VD-Suite)**
+> **IF YOU WANT THE FULL MAINTAINED EXPERIENCE OF IMAGEOVERLAY, GO TO [VD SUITE](https://github.com/asnreal/VD-Suite)**
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/asnreal/VD-Suite/main/assets/Unishade.png" width="104" alt="VD icon"/>
@@ -13,12 +13,15 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/platform-Windows-a8121f" alt="Windows"/>
+  <a href="https://github.com/asnreal/ImageOverlay/releases/latest"><img src="https://img.shields.io/github/v/release/asnreal/ImageOverlay?label=version&color=a8121f" alt="Latest version"/></a>
+  <a href="https://github.com/asnreal/ImageOverlay/releases"><img src="https://img.shields.io/github/downloads/asnreal/ImageOverlay/total?color=a8121f" alt="Downloads"/></a>
   <img src="https://img.shields.io/badge/install-none%20needed-a8121f" alt="No install needed"/>
 </p>
 
-<h3 align="center">
-  <a href="https://github.com/asnreal/ImageOverlay/raw/main/dist/ImageOverlay.exe">⬇ Download for Windows</a>
-</h3>
+<p align="center">
+  <a href="https://github.com/asnreal/ImageOverlay/releases/latest/download/ImageOverlay.exe"><img src="https://img.shields.io/badge/Download_for_Windows-a8121f?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows" height="44"/></a>
+  <br/><sub><a href="https://github.com/asnreal/ImageOverlay/releases">All versions</a></sub>
+</p>
 
 It's a window over the game that shows the map's callouts. Clicking it never takes focus away from the game.
 
@@ -32,7 +35,7 @@ It's a window over the game that shows the map's callouts. Clicking it never tak
 
 ## How to install
 
-1. Click **[Download for Windows](https://github.com/asnreal/ImageOverlay/raw/main/dist/ImageOverlay.exe)**. There's nothing to install: it's one file, so put it in a folder of its own.
+1. Click **[Download for Windows](https://github.com/asnreal/ImageOverlay/releases/latest/download/ImageOverlay.exe)**. There's nothing to install: it's one file, so put it in a folder of its own.
 2. Open `ImageOverlay.exe`. If Windows warns you, click **More info**, then **Run anyway**. The app isn't code-signed.
 
 ## How to use
